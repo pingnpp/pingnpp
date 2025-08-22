@@ -1,6 +1,6 @@
 <img
   width="100%"
-  src="https://capsule-render.vercel.app/api?type=egg&height=300&color=gradient&color=auto&height=300"
+  src="https://capsule-render.vercel.app/api?type=egg&height=250&color=gradient"
   alt="Header"
 />
 
@@ -9,7 +9,7 @@
 
 <img
   width="100%"
-  src="https://capsule-render.vercel.app/api?type=egg&height=300&color=gradient&color=auto&height=300&section=footer"
+  src="https://capsule-render.vercel.app/api?type=egg&height=250&color=gradient&section=footer"
   alt="Footer"
 />
 
